@@ -1,0 +1,35 @@
+=======================================================
+Program Klasifikasi EMNIST Dimulai pada Sun Nov  9 18:15:18 2025
+Log Output: C:\Users\DELL\Downloads\ATS_Zabitha_Machine Vision_OUTPUT\evaluation_log.txt
+=======================================================
+Memuat dan melakukan sampling data seimbang...
+Total sampel final: 2600 (26 kelas)
+
+[HOG] Ekstraksi fitur: Orient=9, PPC=(8, 8), CPB=(2, 2)...
+Progress HOG: 0/2600
+Progress HOG: 500/2600
+Progress HOG: 1000/2600
+Progress HOG: 1500/2600
+Progress HOG: 2000/2600
+Progress HOG: 2500/2600
+Dimensi fitur HOG: (2600, 144)
+
+---------- FASE: EVALUASI LOOCV FINAL ----------
+
+[LOOCV] Memulai evaluasi akhir (Kernel=linear, C=10.0)...
+PERINGATAN: LOOCV pada 2600 sampel akan memakan waktu lama!
+
+--- HASIL METRIK LOOCV FINAL ---
+Waktu total komputasi LOOCV: 0.09 jam
+Akurasi LOOCV: 74.19%
+
+[VISUALISASI] Confusion Matrix disimpan ke: C:\Users\DELL\Downloads\ATS_Zabitha_Machine Vision_OUTPUT\confusion_matrix_hog_svm_linear.png
+
+--- ANALISIS HASIL LOOCV ---
+• LOOCV menguji setiap data sebagai test case, sangat teliti tapi memakan waktu lama.
+• Akurasi 74.19% menunjukkan kemampuan model mengenali huruf dengan fitur HOG.
+• Jika kelas tertentu memiliki banyak kesalahan pada confusion matrix, perlu tuning HOG/SVM lebih lanjut.
+
+Akurasi Akhir LOOCV: 74.19%
+
+--- PROGRAM SELESAI ---
